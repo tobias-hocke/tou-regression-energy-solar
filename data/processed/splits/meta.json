@@ -1,0 +1,25 @@
+{
+  "fused_source": "../data/processed/fused_datasource.csv",
+  "target": "capacity_factor",
+  "features": [
+    "ghi_w_m2",
+    "capacity_solar_mw",
+    "hour_sin",
+    "hour_cos",
+    "doy_sin",
+    "doy_cos",
+    "is_weekend"
+  ],
+  "train_window": [
+    "2020-01-01 00:00:00+01:00",
+    "2024-12-31 23:45:00+01:00"
+  ],
+  "test_window": [
+    "2025-01-01 00:00:00+01:00",
+    "2025-07-31 00:00:00+02:00"
+  ],
+  "rows": {
+    "train": 175392,
+    "test": 20253
+  }
+}
